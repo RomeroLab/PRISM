@@ -8,6 +8,11 @@ This is the official repository for the paper:
 
 PRISM is a PyTorch Lightning-based framework for supervised fine-tuning of ESM2 protein language models on antibody sequences. It features a multi-head architecture that jointly learns amino acid identity prediction and germline/non-germline (GL/NGL) position classification.
 
+## Resources
+
+- **Model weights**: [RomeroLab-Duke/prism-antibody](https://huggingface.co/RomeroLab-Duke/prism-antibody)
+- **Training data**: [RomeroLab-Duke/prism-antibody-data](https://huggingface.co/datasets/RomeroLab-Duke/prism-antibody-data) — curated unpaired & paired OAS antibody sequences plus the exact download manifest used to build them.
+
 ---
 
 # Part 1: User Guide
